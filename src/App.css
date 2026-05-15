@@ -1,0 +1,176 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BODY */
+body {
+  font-family: "Poppins", sans-serif;
+  background: radial-gradient(circle at top, #0f172a, #020617);
+  color: white;
+  scroll-behavior: smooth;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  backdrop-filter: blur(12px);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+}
+
+/* MOBILE MENU */
+.menu {
+  display: none;
+  cursor: pointer;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.profile {
+  width: 140px;
+  border-radius: 50%;
+  margin-bottom: 20px;
+}
+
+.typing {
+  color: cyan;
+  margin: 10px 0;
+}
+
+/* BUTTON */
+.btn {
+  padding: 12px 25px;
+  background: linear-gradient(135deg, cyan, blue);
+  border-radius: 25px;
+  text-decoration: none;
+  color: white;
+}
+
+/* PROJECTS */
+.project-card {
+  margin: 30px auto;
+  width: 80%;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 20px;
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+}
+
+.project-card iframe {
+  width: 100%;
+  height: 250px;
+  border-radius: 10px;
+  border: none;
+}
+
+/* SKILLS */
+.skill {
+  width: 80%;
+  margin: 15px auto;
+}
+
+.bar {
+  background: #1e293b;
+  height: 10px;
+  border-radius: 10px;
+}
+
+.progress {
+  background: linear-gradient(90deg, cyan, blue);
+  height: 10px;
+  border-radius: 10px;
+}
+
+/* CONTACT */
+form {
+  display: flex;
+  flex-direction: column;
+  width: 80%;
+  margin: auto;
+}
+
+input,
+textarea {
+  margin: 10px 0;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+}
+
+button {
+  padding: 12px;
+  background: cyan;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+/* 🌈 ADVANCED GRADIENT GLOW */
+.hero::before {
+  content: "";
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  background: cyan;
+  filter: blur(150px);
+  top: 0;
+  left: 50%;
+}
+
+/* 📱 RESPONSIVE */
+@media (max-width: 768px) {
+  .nav-links {
+    position: absolute;
+    top: 70px;
+    right: 0;
+    flex-direction: column;
+    background: black;
+    width: 200px;
+    display: none;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .menu {
+    display: block;
+  }
+
+  .project-card {
+    width: 95%;
+  }
+
+  .skill {
+    width: 95%;
+  }
+
+  form {
+    width: 95%;
+  }
+}

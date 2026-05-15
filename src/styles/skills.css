@@ -1,0 +1,11 @@
+.bar {
+  background: #1e293b;
+  height: 8px;
+  border-radius: 10px;
+}
+
+.bar div {
+  background: #38bdf8;
+  height: 100%;
+  border-radius: 10px;
+}

@@ -1,0 +1,51 @@
+.hero {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.btn {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background: linear-gradient(45deg, #6366f1, #06b6d4);
+  color: white;
+  border-radius: 10px;
+}
+
+.hero-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.hero-image img {
+  width: 280px;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 50%;
+
+  /* Glass glow effect */
+  border: 3px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 0 40px rgba(99, 102, 241, 0.6);
+
+  transition: 0.3s;
+}
+
+.hero-image img:hover {
+  transform: scale(1.05);
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .hero-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-image img {
+    width: 200px;
+    height: 200px;
+  }
+}
