@@ -1,51 +1,73 @@
 .hero {
-  height: 100vh;
   display: flex;
-  flex-direction: column;
-  justify-content: center;
-}
-
-.btn {
-  margin-top: 20px;
-  padding: 10px 20px;
-  background: linear-gradient(45deg, #6366f1, #06b6d4);
-  color: white;
-  border-radius: 10px;
-}
-
-.hero-container {
-  display: flex;
+  justify-content: space-around;
   align-items: center;
-  justify-content: space-between;
-  gap: 40px;
+  height: 100vh;
 }
-
-.hero-image img {
-  width: 280px;
-  height: 280px;
-  object-fit: cover;
+.profile-img {
+  width: 250px;
   border-radius: 50%;
-
-  /* Glass glow effect */
-  border: 3px solid rgba(255, 255, 255, 0.2);
-  box-shadow: 0 0 40px rgba(99, 102, 241, 0.6);
-
-  transition: 0.3s;
+  box-shadow: 0 0 40px #00c6ff;
+}
+.gradient-text {
+  background: linear-gradient(45deg, #00c6ff, #a1b8d4);
+  -webkit-background-clip: text;
+  color: transparent;
 }
 
-.hero-image img:hover {
-  transform: scale(1.05);
+.resume-btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 14px 28px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #100202;
+  text-decoration: none;
+  border-radius: 40px;
+  background: linear-gradient(135deg, #4ba865, #b157ce);
+  box-shadow: 0 8px 25px rgba(147, 172, 203, 0.4);
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
 }
 
-/* Mobile */
-@media (max-width: 768px) {
-  .hero-container {
-    flex-direction: column;
-    text-align: center;
-  }
+/* Hover Effect */
+.resume-btn:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 12px 30px rgba(79, 102, 131, 0.6);
+}
 
-  .hero-image img {
-    width: 200px;
-    height: 200px;
+/* Click Effect */
+.resume-btn:active {
+  transform: scale(0.95);
+}
+
+/* Glow Animation */
+.resume-btn::before {
+  content: "";
+  position: absolute;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(
+    120deg,
+    transparent,
+    rgba(255, 255, 255, 0.4),
+    transparent
+  );
+  top: -50%;
+  left: -50%;
+  transform: rotate(25deg);
+  transition: 0.5s;
+}
+
+.resume-btn:hover::before {
+  left: 100%;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .resume-btn {
+    padding: 12px 22px;
+    font-size: 14px;
   }
 }
